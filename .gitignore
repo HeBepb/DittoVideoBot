@@ -1,0 +1,15 @@
+# Project specific
+work/
+
+# Emacs autosave, backup
+\#*\#
+*~
+
+# Nano autosave
+*.swp
+
+# Python cache
+__pycache__/
+
+# Python venv dir
+venv/

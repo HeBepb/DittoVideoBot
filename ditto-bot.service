@@ -1,0 +1,20 @@
+[Unit]
+Description=Ditto video download telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=__DIR__/work/
+ExecStart=__DIR__/main.py
+Environment=VIRTUAL_ENV=__DIR__/venv
+Environment=PATH=__DIR__/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+StandardOutput=journal
+StandardError=journal
+Restart=always
+RestartSec=60
+StartLimitBurst=5
+StartLimitIntervalSec=600
+
+[Install]
+WantedBy=default.target
