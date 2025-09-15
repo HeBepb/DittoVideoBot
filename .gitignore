@@ -13,3 +13,6 @@ __pycache__/
 
 # Python venv dir
 venv/
+
+# Patches
+*.patch
